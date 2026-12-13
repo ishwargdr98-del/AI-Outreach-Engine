@@ -62,8 +62,8 @@ Example Business,contact@example.com
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-url>
-cd day16_batch_outreach
+git clone https://github.com/ishwargdr98-del/AI-Outreach-Engine.git
+cd AI-Outreach-Engine
 ```
 
 ### 2. Install dependencies
