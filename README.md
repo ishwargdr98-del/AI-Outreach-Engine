@@ -19,9 +19,10 @@ An AI-powered B2B outreach automation system built with Python, CrewAI, Google G
 2. Check existing SQLite CRM records to identify previously contacted companies.
 3. Research target companies using AI agents and available web search tools.
 4. Generate personalized cold email drafts using CrewAI and Google Gemini.
-5. Review and approve email drafts before sending.
-6. Send approved emails through Gmail SMTP.
-7. Store successful outreach records in the SQLite database.
+5. Email preview with manual approval/rejection through Streamlit UI.
+6. Human approval required before sending emails.
+7. Send approved emails through Gmail SMTP.
+8. Store successful outreach records in the SQLite database.
 
 ## Tech Stack
 
