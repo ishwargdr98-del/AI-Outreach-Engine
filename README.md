@@ -37,7 +37,7 @@ An AI-powered B2B outreach automation system built with Python, CrewAI, Google G
 ## Project Structure
 
 ```text
-day16_batch_outreach/
+AI-Outreach-Engine/
 ├── .gitignore
 ├── .env.example
 ├── app.py
