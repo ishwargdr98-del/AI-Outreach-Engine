@@ -46,7 +46,7 @@ AI-Outreach-Engine/
 └── requirements.txt
 ```
 
-Local files such as `.env`, `leads.csv`, and `outreach_memory.db` are excluded from version control.
+Note:Local files such as `.env`, `leads.csv`, and `outreach_memory.db` are excluded from version control.
 
 ## CSV Format
 
