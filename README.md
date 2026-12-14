@@ -105,6 +105,7 @@ Open the Local URL shown in your terminal.
 - Human approval is required before sending generated email drafts.
 - AI-generated research and email content should be reviewed for accuracy.
 - Keep API keys, passwords, local databases, and private lead data out of version control.
+- - Gemini and Serper API usage may be subject to provider-specific quotas, rate limits, and charges depending on the selected plan.
 
 ## Future Improvements
 
