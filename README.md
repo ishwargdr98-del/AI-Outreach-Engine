@@ -13,6 +13,10 @@ An AI-powered B2B outreach automation system built with Python, CrewAI, Google G
 - Duplicate lead detection
 - Live campaign progress tracking
 
+## Application Preview
+
+![AI Outreach Engine Dashboard](screenshots/dashboard.png)
+
 ## How It Works
 
 1. Upload a CSV file containing company names and target email addresses.
