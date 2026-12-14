@@ -15,7 +15,7 @@ An AI-powered B2B outreach automation system built with Python, CrewAI, Google G
 
 ## Application Preview
 
-![AI Outreach Engine Dashboard](screenshots/dashboard.png)
+![AI Outreach Engine Dashboard](dashboard.png)
 
 ## How It Works
 
