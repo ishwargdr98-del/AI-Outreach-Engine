@@ -58,41 +58,46 @@ Demo Company,demo@example.com
 Example Business,contact@example.com
 ```
 
-## Setup & How to Run
+## Installation (Windows)
 
 ### 1. Clone the repository
 
-```bash
+```powershell
 git clone https://github.com/ishwargdr98-del/AI-Outreach-Engine.git
 cd AI-Outreach-Engine
 ```
 
-### 2. Install dependencies
+### 2. Create a virtual environment
 
-```bash
+```powershell
+python -m venv .venv
+.venv\Scripts\activate
+```
+
+### 3. Install dependencies
+
+```powershell
 pip install -r requirements.txt
 ```
 
-### 3. Configure environment variables
+### 4. Configure environment variables
 
-Create a `.env` file in the project directory using `.env.example` as a template.
+Copy `.env.example` and rename the copy to `.env`.
 
-Add your credentials:
+Add your own credentials:
 
-```env
-GEMINI_API_KEY=your_gemini_api_key
-SERPER_API_KEY=your_serper_api_key
-SENDER_EMAIL=your_email@gmail.com
-APP_PASSWORD=your_gmail_app_password
+- GEMINI_API_KEY
+- SERPER_API_KEY
+- SENDER_EMAIL
+- APP_PASSWORD
+
+### 5. Run the application
+
+```powershell
+python -m streamlit run app.py
 ```
 
-Never upload your actual `.env` file or credentials to GitHub.
-
-### 4. Run the application
-
-```bash
-streamlit run app.py
-```
+Open the Local URL shown in your terminal.
 
 ## Notes & Limitations
 
