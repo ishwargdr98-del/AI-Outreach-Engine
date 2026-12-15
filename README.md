@@ -5,7 +5,7 @@ Writing personalized cold emails for every B2B lead takes hours of manual resear
 ## Features
 
 - CSV-based lead upload
-- AI-powered company research
+- AI-powered company research (live web search via Serper)
 - Personalized cold email generation
 - Email preview and manual approval
 - Gmail SMTP email integration
