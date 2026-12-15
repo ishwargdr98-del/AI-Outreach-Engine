@@ -1,6 +1,6 @@
 # AI-Powered B2B Outreach Engine
 
-An AI-powered B2B outreach automation system built with Python, CrewAI, Google Gemini API, Streamlit, and SQLite. It helps automate company research, personalized cold email generation, and lead management with human approval before sending emails.
+Writing personalized cold emails for every B2B lead takes hours of manual research and writing. This AI-powered outreach automation system solves that. Built with Python, CrewAI, Google Gemini API, Streamlit, and SQLite, it automates company research, personalized cold email generation, and lead management, with human approval before any email is sent.
 
 ## Features
 
