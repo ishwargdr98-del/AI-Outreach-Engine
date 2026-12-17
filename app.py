@@ -20,6 +20,8 @@ from crewai.tools import tool
 from crewai_tools import SerperDevTool
 
 
+
+
 # ==========================================
 # STREAMLIT PAGE
 # ==========================================
@@ -40,11 +42,17 @@ st.caption("Upload leads, run the existing AI outreach workflow, and monitor CRM
 
 load_dotenv()
 
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
-SERPER_API_KEY = os.getenv("SERPER_API_KEY")
+def get_secret(key):
+    try:
+        return st.secrets[key]
+    except (KeyError, FileNotFoundError):
+        return os.getenv(key)
 
-SENDER_EMAIL = os.getenv("SENDER_EMAIL")
-APP_PASSWORD = os.getenv("APP_PASSWORD")
+GEMINI_API_KEY = get_secret("GEMINI_API_KEY")
+SERPER_API_KEY = get_secret("SERPER_API_KEY")
+
+SENDER_EMAIL = get_secret("SENDER_EMAIL")
+APP_PASSWORD = get_secret("APP_PASSWORD")
 
 DB_NAME = "outreach_memory.db"
 # Current campaign results
@@ -519,13 +527,8 @@ with col2:
 
     history_df = get_all_sent_leads()
     st.metric("Total companies contacted", len(history_df))
-    st.dataframe(history_df, use_container_width=True)
+    st.dataframe(history_df, width="stretch")
 
-st.info(
-    "Note: Email preview approval still uses the existing terminal input "
-    "(y/n). The Streamlit page handles CSV upload, campaign launch, progress, "
-    "summary, and CRM history."
-)
 
 if st.session_state.get("pending_email"):
 
@@ -574,7 +577,9 @@ if st.session_state.get("pending_email"):
             else:
                 st.error("Invalid email draft format.")
     with col2:
-        if st.button("❌ Reject Email"):
+        if st.button("Reject Email"):
             st.session_state.pending_email = None
             st.success("Email rejected successfully.")
             st.rerun()
+
+
