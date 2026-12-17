@@ -1,4 +1,4 @@
-crewai==1.15.41
+crewai[google-genai]==1.15.41
 crewai-tools==1.15.41
 pandas==2.3.3
 python-dotenv==1.2.4
